@@ -1,0 +1,11 @@
+{
+  "title": "Connorsmash",
+  "description": "Play a fast-paced platform fighting game with friends, featuring lively arenas, character battles, and action-packed matchups.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
