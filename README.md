@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-46%25-yellow)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 Rooftop Rumble（Knockout Arcade）是一款原创街机平台格斗游戏：可挑战 CPU，或与好友共享键盘双人对战。基于 React 19 + Vite 8 + Tailwind CSS 4，纯浏览器本地运行。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
