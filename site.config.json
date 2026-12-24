@@ -1,11 +1,15 @@
 {
-  "title": "Connorsmash",
-  "description": "Play a fast-paced platform fighting game with friends, featuring lively arenas, character battles, and action-packed matchups.",
+  "title": "Rooftop Rumble · YYC³ 格斗竞技场",
+  "description": "节奏紧凑的平台格斗游戏，包含多样竞技场、角色对战与多人玩法。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
